@@ -1,31 +1,7 @@
-## Yo~ Moon Duck Here👀
+## About Me
 
-<a>  <img src="https://streak-stats.demolab.com/?user=Mduck7" />
-</a>
+
 ## Skill
-<a>  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mduck7" />
-</a>
-
-<a>
-</a>
-
-
-##
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 
