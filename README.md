@@ -1,4 +1,35 @@
-## Hi there 👋
+## Yo~ Moon Duck Here👀
+
+<a>  <img src="https://streak-stats.demolab.com/?user=Mduck7" />
+</a>
+## Skill
+<a>  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mduck7" />
+</a>
+
+<a>
+</a>
+
+
+##
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <!--
 **MDuck7/MDuck7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
